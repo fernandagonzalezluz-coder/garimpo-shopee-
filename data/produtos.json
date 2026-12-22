@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-21T20:01:37.268468+00:00",
+  "data": "2026-12-22T17:49:39.013460+00:00",
   "totalEncontrado": 99,
   "total": 20,
   "limiteDiario": 20,
@@ -15,6 +15,54 @@
   ],
   "erros": [],
   "produtos": [
+    {
+      "itemId": 58212716558,
+      "productName": "Óleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L'Oréal Paris Elseve 100ml",
+      "productLink": "https://shopee.com.br/product/1855095856/58212716558",
+      "offerLink": "https://s.shopee.com.br/3Vmo1R3WnY",
+      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
+      "priceMin": "36.9",
+      "priceMax": "36.9",
+      "priceDiscountRate": 39,
+      "sales": 38767,
+      "ratingStar": "4.9",
+      "commissionRate": "0.26",
+      "sellerCommissionRate": "0.2",
+      "shopeeCommissionRate": "0.06",
+      "commission": "9.594",
+      "shopId": 1855095856,
+      "shopName": "L'Oréal Paris - Loja Oficial",
+      "shopType": [
+        1
+      ],
+      "periodStartTime": 1796235360,
+      "periodEndTime": 1798772399,
+      "origemGarimpo": "recomendados",
+      "origensGarimpo": [
+        "recomendados",
+        "mais_vendidos"
+      ],
+      "vendas": 38767,
+      "avaliacao": 4.9,
+      "comissaoPercentual": 26.0,
+      "comissaoVendedorPercentual": 20.0,
+      "comissaoShopeePercentual": 6.0,
+      "precoInformado": 36.9,
+      "temComissaoInformada": true,
+      "temLinkAfiliado": true,
+      "scoreGarimpo": 92.02,
+      "classificacaoGarimpo": "Destaque",
+      "observacoesGarimpo": {
+        "vendas": 38767,
+        "comissaoPercentual": 26.0,
+        "avaliacao": 4.9,
+        "pontuacao": 92.02,
+        "origens": [
+          "recomendados",
+          "mais_vendidos"
+        ]
+      }
+    },
     {
       "itemId": 29374862474,
       "productName": "CELIMAX The Vita A Retinal Shot Tightening Booster, 15ml",
@@ -402,7 +450,7 @@
       "offerLink": "https://s.shopee.com.br/9pgq7FLEDx",
       "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c",
       "priceMin": "12.79",
-      "priceMax": "43.52",
+      "priceMax": "43.55",
       "priceDiscountRate": 74,
       "sales": 62324,
       "ratingStar": "4.8",
@@ -498,7 +546,7 @@
       "offerLink": "https://s.shopee.com.br/6AnXkVZBea",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-823qv-mp97g79bqk8w0d",
       "priceMin": "47.98",
-      "priceMax": "169.97",
+      "priceMax": "169.98",
       "priceDiscountRate": 23,
       "sales": 3442,
       "ratingStar": "5",
@@ -689,7 +737,7 @@
       "productLink": "https://shopee.com.br/product/457864097/41713766789",
       "offerLink": "https://s.shopee.com.br/2qX5mNgzkt",
       "imageUrl": "https://cf.shopee.com.br/file/sg-11134207-8258b-mwataspvsfet91",
-      "priceMin": "91.5",
+      "priceMin": "91.44",
       "priceMax": "188.99",
       "priceDiscountRate": 62,
       "sales": 1767,
@@ -697,7 +745,7 @@
       "commissionRate": "0.24",
       "sellerCommissionRate": "0.21",
       "shopeeCommissionRate": "0.03",
-      "commission": "21.96",
+      "commission": "21.9456",
       "shopId": 457864097,
       "shopName": "koksara.kbeauty",
       "shopType": [
@@ -715,7 +763,7 @@
       "comissaoPercentual": 24.0,
       "comissaoVendedorPercentual": 21.0,
       "comissaoShopeePercentual": 3.0,
-      "precoInformado": 91.5,
+      "precoInformado": 91.44,
       "temComissaoInformada": true,
       "temLinkAfiliado": true,
       "scoreGarimpo": 77.58,
@@ -917,52 +965,6 @@
         "comissaoPercentual": 26.0,
         "avaliacao": 5.0,
         "pontuacao": 76.38,
-        "origens": [
-          "recomendados",
-          "mais_vendidos"
-        ]
-      }
-    },
-    {
-      "itemId": 58256439593,
-      "productName": "Percarbonato Calisul Tira Manchas Roupas Brancas e Coloridas",
-      "productLink": "https://shopee.com.br/product/761647073/58256439593",
-      "offerLink": "https://s.shopee.com.br/9pgoFTlkMj",
-      "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mqdb9tob0xdu3d",
-      "priceMin": "16.49",
-      "priceMax": "52.99",
-      "priceDiscountRate": 48,
-      "sales": 56451,
-      "ratingStar": "4.9",
-      "commissionRate": "0.09",
-      "sellerCommissionRate": "0.06",
-      "shopeeCommissionRate": "0.03",
-      "commission": "1.4841",
-      "shopId": 761647073,
-      "shopName": "Papel fotografico e Papelaria",
-      "shopType": [],
-      "periodStartTime": 1788010920,
-      "periodEndTime": 32503651199,
-      "origemGarimpo": "recomendados",
-      "origensGarimpo": [
-        "recomendados",
-        "mais_vendidos"
-      ],
-      "vendas": 56451,
-      "avaliacao": 4.9,
-      "comissaoPercentual": 9.0,
-      "comissaoVendedorPercentual": 6.0,
-      "comissaoShopeePercentual": 3.0,
-      "precoInformado": 16.49,
-      "temComissaoInformada": true,
-      "temLinkAfiliado": true,
-      "scoreGarimpo": 74.36,
-      "classificacaoGarimpo": "Boa oportunidade",
-      "observacoesGarimpo": {
-        "vendas": 56451,
-        "comissaoPercentual": 9.0,
-        "avaliacao": 4.9,
-        "pontuacao": 74.36,
         "origens": [
           "recomendados",
           "mais_vendidos"
